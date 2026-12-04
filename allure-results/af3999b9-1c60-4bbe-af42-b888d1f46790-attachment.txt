@@ -1,0 +1,12 @@
+[
+  'shoes for men sports',
+  'shoes for woman',
+  'shoes for men casual',
+  'shoes for men formal',
+  'shoes rack with door',
+  'shoes for men sports puma',
+  'shoes for women casual',
+  'shoes for men sports nike',
+  'shoes stand for home metal',
+  'shoes cleaner'
+]
