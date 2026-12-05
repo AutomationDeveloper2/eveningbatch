@@ -2,11 +2,11 @@
   "config": {
     "argv": [
       "C:\\Program Files\\nodejs\\node.exe",
-      "C:\\Users\\Qsp\\Desktop\\7-9pm\\node_modules\\@playwright\\test\\cli.js",
+      "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\node_modules\\@playwright\\test\\cli.js",
       "test"
     ],
-    "configFile": "C:\\Users\\Qsp\\Desktop\\7-9pm\\playwright.config.ts",
-    "rootDir": "C:/Users/Qsp/Desktop/7-9pm/tests",
+    "configFile": "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\playwright.config.ts",
+    "rootDir": "C:/Users/Qsp/Desktop/junior2/eveningbatch/tests",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -22,7 +22,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "C:/Users/Qsp/Desktop/7-9pm/test-results",
+        "outputDir": "C:/Users/Qsp/Desktop/junior2/eveningbatch/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -30,7 +30,7 @@
         },
         "id": "chromium",
         "name": "chromium",
-        "testDir": "C:/Users/Qsp/Desktop/7-9pm/tests",
+        "testDir": "C:/Users/Qsp/Desktop/junior2/eveningbatch/tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -42,15 +42,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results",
+        "outputDir": "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 4
         },
         "name": "chromium",
-        "testDir": "C:\\Users\\Qsp\\Desktop\\7-9pm\\tests",
-        "snapshotDir": "C:\\Users\\Qsp\\Desktop\\7-9pm\\tests",
+        "testDir": "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\tests",
+        "snapshotDir": "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\tests",
         "testIgnore": [],
         "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 30000,
@@ -100,7 +100,7 @@
         }
       ],
       [
-        "C:\\Users\\Qsp\\Desktop\\7-9pm\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
         null
       ]
     ],
@@ -138,18 +138,35 @@
                 {
                   "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 5293,
-                  "errors": [],
+                  "status": "interrupted",
+                  "duration": 61,
+                  "error": {
+                    "message": "Error: browserContext.newPage: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\Qsp\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\Qsp\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-t3cqxy --remote-debugging-pipe --no-startup-window\n<launched> pid=21920",
+                    "stack": "Error: browserContext.newPage: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\Qsp\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\Qsp\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-t3cqxy --remote-debugging-pipe --no-startup-window\n<launched> pid=21920"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.newPage: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> C:\\Users\\Qsp\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1248\\chrome-headless-shell-win64\\chrome-headless-shell.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=C:\\Users\\Qsp\\AppData\\Local\\Temp\\playwright_chromiumdev_profile-t3cqxy --remote-debugging-pipe --no-startup-window\n<launched> pid=21920"
+                    },
+                    {
+                      "message": "Error: browserContext.close: Target page, context or browser has been closed"
+                    }
+                  ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-04T10:43:57.559Z",
+                  "startTime": "2026-12-05T11:04:24.317Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\test-results\\Assertion-soft-assertion-chromium\\error-context.md"
+                    }
+                  ]
                 }
               ],
-              "status": "expected"
+              "status": "skipped"
             }
           ],
           "id": "485a1b9e53d08b59bbb0-0bf05c1f6a4da9f70cf9",
@@ -168,22 +185,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 2569,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:03.156Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "485a1b9e53d08b59bbb0-90b639664cfb56c1bce9",
@@ -214,18 +217,35 @@
                 {
                   "workerIndex": 1,
                   "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 7578,
-                  "errors": [],
+                  "status": "interrupted",
+                  "duration": 558,
+                  "error": {
+                    "message": "Error: browserContext.newPage: Target page, context or browser has been closed",
+                    "stack": "Error: browserContext.newPage: Target page, context or browser has been closed"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.newPage: Target page, context or browser has been closed"
+                    },
+                    {
+                      "message": "Error: browserContext.close: Target page, context or browser has been closed"
+                    }
+                  ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-04T10:43:57.510Z",
+                  "startTime": "2026-12-05T11:04:24.303Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\test-results\\AutoWait-XpathByAttribute-chromium\\error-context.md"
+                    }
+                  ]
                 }
               ],
-              "status": "expected"
+              "status": "skipped"
             }
           ],
           "id": "7a795d03fec06dc9a15b-ca7db14a8df0689a4225",
@@ -256,18 +276,35 @@
                 {
                   "workerIndex": 2,
                   "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 7894,
-                  "errors": [],
+                  "status": "interrupted",
+                  "duration": 752,
+                  "error": {
+                    "message": "Error: browserContext.newPage: Target page, context or browser has been closed",
+                    "stack": "Error: browserContext.newPage: Target page, context or browser has been closed"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserContext.newPage: Target page, context or browser has been closed"
+                    },
+                    {
+                      "message": "Error: browserContext.close: Target page, context or browser has been closed"
+                    }
+                  ],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-04T10:43:57.553Z",
+                  "startTime": "2026-12-05T11:04:24.279Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\test-results\\browserControl-screenshot-chromium\\error-context.md"
+                    }
+                  ]
                 }
               ],
-              "status": "expected"
+              "status": "skipped"
             }
           ],
           "id": "db00c8eca53eef47cd27-cfb8c79e2966919a6d38",
@@ -298,25 +335,32 @@
                 {
                   "workerIndex": 3,
                   "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 16978,
-                  "errors": [],
-                  "stdout": [
+                  "status": "interrupted",
+                  "duration": 733,
+                  "error": {
+                    "message": "Error: browserContext.close: Target page, context or browser has been closed",
+                    "stack": "Error: browserContext.close: Target page, context or browser has been closed"
+                  },
+                  "errors": [
                     {
-                      "text": "alert\n"
-                    },
-                    {
-                      "text": "I am an alert box!\n"
+                      "message": "Error: browserContext.close: Target page, context or browser has been closed"
                     }
                   ],
+                  "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-04T10:43:57.510Z",
+                  "startTime": "2026-12-05T11:04:24.298Z",
                   "annotations": [],
-                  "attachments": []
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\Qsp\\Desktop\\junior2\\eveningbatch\\test-results\\dialog-dialog1-chromium\\error-context.md"
+                    }
+                  ]
                 }
               ],
-              "status": "expected"
+              "status": "skipped"
             }
           ],
           "id": "c88648056942dba76546-bbfdb8ffb672e6170707",
@@ -334,7 +378,7 @@
       "specs": [
         {
           "title": "AutoSuggestion",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -343,62 +387,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
-                  "status": "failed",
-                  "duration": 26602,
-                  "error": {
-                    "message": "TimeoutError: locator.fill: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#twotabsearchtextbox')\u001b[22m\n\u001b[2m    - waiting for \"https://www.amazon.com/\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://www.amazon.com/\"\u001b[22m\n",
-                    "stack": "TimeoutError: locator.fill: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#twotabsearchtextbox')\u001b[22m\n\u001b[2m    - waiting for \"https://www.amazon.com/\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://www.amazon.com/\"\u001b[22m\n\n    at C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\Dropdown.spec.ts:67:48",
-                    "location": {
-                      "file": "C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\Dropdown.spec.ts",
-                      "column": 48,
-                      "line": 67
-                    },
-                    "snippet": "\u001b[0m \u001b[90m 65 |\u001b[39m test\u001b[33m.\u001b[39monly(\u001b[32m\"AutoSuggestion\"\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 66 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m\"https://www.amazon.com/\"\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"#twotabsearchtextbox\"\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m\"shoes\"\u001b[39m)\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 68 |\u001b[39m     \u001b[36mlet\u001b[39m suggestion\u001b[33m:\u001b[39m\u001b[33mLocator\u001b[39m[]\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"//div[@role='row']\"\u001b[39m)\u001b[33m.\u001b[39mall()\n \u001b[90m 69 |\u001b[39m     \u001b[36mfor\u001b[39m(\u001b[36mlet\u001b[39m allsuggestion \u001b[36mof\u001b[39m suggestion){\n \u001b[90m 70 |\u001b[39m      \u001b[36mlet\u001b[39m  text\u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m allsuggestion\u001b[33m.\u001b[39mtextContent()\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\Dropdown.spec.ts",
-                        "column": 48,
-                        "line": 67
-                      },
-                      "message": "TimeoutError: locator.fill: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#twotabsearchtextbox')\u001b[22m\n\u001b[2m    - waiting for \"https://www.amazon.com/\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://www.amazon.com/\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 65 |\u001b[39m test\u001b[33m.\u001b[39monly(\u001b[32m\"AutoSuggestion\"\u001b[39m\u001b[33m,\u001b[39m\u001b[36masync\u001b[39m({page})\u001b[33m=>\u001b[39m{\n \u001b[90m 66 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m\"https://www.amazon.com/\"\u001b[39m)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 67 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"#twotabsearchtextbox\"\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m\"shoes\"\u001b[39m)\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 68 |\u001b[39m     \u001b[36mlet\u001b[39m suggestion\u001b[33m:\u001b[39m\u001b[33mLocator\u001b[39m[]\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"//div[@role='row']\"\u001b[39m)\u001b[33m.\u001b[39mall()\n \u001b[90m 69 |\u001b[39m     \u001b[36mfor\u001b[39m(\u001b[36mlet\u001b[39m allsuggestion \u001b[36mof\u001b[39m suggestion){\n \u001b[90m 70 |\u001b[39m      \u001b[36mlet\u001b[39m  text\u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m allsuggestion\u001b[33m.\u001b[39mtextContent()\u001b[0m\n\u001b[2m    at C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\Dropdown.spec.ts:67:48\u001b[22m"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:05.276Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\Dropdown-AutoSuggestion-chromium\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\Dropdown-AutoSuggestion-chromium\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\Dropdown-AutoSuggestion-chromium\\error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\Dropdown.spec.ts",
-                    "column": 48,
-                    "line": 67
-                  }
-                }
-              ],
-              "status": "unexpected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "5ee418ab21dfb20a53fd-1c931a3293c49ae9a93c",
@@ -425,26 +415,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 1324,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\.playwright-artifacts-2\\ca3fed10-41bc-4ed3-80fe-e8bd3afeee14\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:05.734Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "5e705bd022864ed01c9e-f098cdb1721e59fdd76a",
@@ -463,22 +435,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 2697,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:07.075Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "5e705bd022864ed01c9e-f3cdd20c763257bb6a4d",
@@ -505,29 +463,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 3974,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\.playwright-artifacts-0\\1ce7ab77-b68c-4c29-ac28-50c95d62765e\n"
-                    },
-                    {
-                      "text": "amruta.txt\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:05.757Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "9cf001fb1419cdd897ff-095529cdcb5d94db423c",
@@ -554,22 +491,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 4099,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:09.775Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "d63184237f32bf31d674-2b21bf349584efbcf485",
@@ -596,22 +519,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 3650,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:09.808Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "4aa9bc4cdf79d110b4d6-58b5b35037c825be3b6f",
@@ -638,26 +547,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 3912,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "[\n  \u001b[32m'shoes for men sports'\u001b[39m,\n  \u001b[32m'shoes for woman'\u001b[39m,\n  \u001b[32m'shoes for men casual'\u001b[39m,\n  \u001b[32m'shoes for men formal'\u001b[39m,\n  \u001b[32m'shoes rack with door'\u001b[39m,\n  \u001b[32m'shoes for men sports puma'\u001b[39m,\n  \u001b[32m'shoes for women casual'\u001b[39m,\n  \u001b[32m'shoes for men sports nike'\u001b[39m,\n  \u001b[32m'shoes stand for home metal'\u001b[39m,\n  \u001b[32m'shoes cleaner'\u001b[39m\n]\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:13.486Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "d7c907d665a482a5810a-13aa113cd01efed088f9",
@@ -675,7 +566,7 @@
       "specs": [
         {
           "title": "login+pommethod+ddt",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -684,62 +575,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 26495,
-                  "error": {
-                    "message": "TimeoutError: locator.fill: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#user-name')\u001b[22m\n",
-                    "stack": "TimeoutError: locator.fill: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#user-name')\u001b[22m\n\n    at loginPage.loginmethod (C:\\Users\\Qsp\\Desktop\\7-9pm\\pages\\loginPage.ts:16:29)\n    at C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\loginPom.spec.ts:21:1",
-                    "location": {
-                      "file": "C:\\Users\\Qsp\\Desktop\\7-9pm\\pages\\loginPage.ts",
-                      "column": 29,
-                      "line": 16
-                    },
-                    "snippet": "\u001b[90m   at \u001b[39m..\\pages\\loginPage.ts:16\n\n\u001b[0m \u001b[90m 14 |\u001b[39m      \u001b[36masync\u001b[39m loginmethod(url\u001b[33m:\u001b[39mstring\u001b[33m,\u001b[39musername\u001b[33m:\u001b[39mstring\u001b[33m,\u001b[39mpassword\u001b[33m:\u001b[39mstring){\n \u001b[90m 15 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(url)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 16 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39musername\u001b[33m.\u001b[39mfill(username)\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 17 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpassword\u001b[33m.\u001b[39mfill(password)\n \u001b[90m 18 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mloginbutton\u001b[33m.\u001b[39mclick()\n \u001b[90m 19 |\u001b[39m      }\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\Qsp\\Desktop\\7-9pm\\pages\\loginPage.ts",
-                        "column": 29,
-                        "line": 16
-                      },
-                      "message": "TimeoutError: locator.fill: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#user-name')\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\loginPage.ts:16\n\n\u001b[0m \u001b[90m 14 |\u001b[39m      \u001b[36masync\u001b[39m loginmethod(url\u001b[33m:\u001b[39mstring\u001b[33m,\u001b[39musername\u001b[33m:\u001b[39mstring\u001b[33m,\u001b[39mpassword\u001b[33m:\u001b[39mstring){\n \u001b[90m 15 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(url)\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 16 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39musername\u001b[33m.\u001b[39mfill(username)\n \u001b[90m    |\u001b[39m                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 17 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpassword\u001b[33m.\u001b[39mfill(password)\n \u001b[90m 18 |\u001b[39m         \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mloginbutton\u001b[33m.\u001b[39mclick()\n \u001b[90m 19 |\u001b[39m      }\u001b[0m\n\u001b[2m    at loginPage.loginmethod (C:\\Users\\Qsp\\Desktop\\7-9pm\\pages\\loginPage.ts:16:29)\u001b[22m\n\u001b[2m    at C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\loginPom.spec.ts:21:1\u001b[22m"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:13.911Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\loginPom-login-pommethod-ddt-chromium\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\loginPom-login-pommethod-ddt-chromium\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\loginPom-login-pommethod-ddt-chromium\\error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\Qsp\\Desktop\\7-9pm\\pages\\loginPage.ts",
-                    "column": 29,
-                    "line": 16
-                  }
-                }
-              ],
-              "status": "unexpected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "995bfa8baa8b565250ff-95edb54ca24914bff3c2",
@@ -766,22 +603,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 3,
-                  "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 6395,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:14.698Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "cbaa1c63de2d9aca63d4-713676e42fc5600ff668",
@@ -808,26 +631,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 888,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "granted\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:17.433Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "dfb18e5cc18e940859b3-0e9975c1cd72921fe8e4",
@@ -854,22 +659,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 2,
-                  "parallelIndex": 2,
-                  "status": "passed",
-                  "duration": 16731,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:18.363Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "d1b20fcaa529232d435e-242c78e063635c766ccb",
@@ -887,7 +678,7 @@
       "specs": [
         {
           "title": "screenshotbyconfig",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -896,62 +687,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 3,
-                  "parallelIndex": 3,
-                  "status": "failed",
-                  "duration": 5936,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"https://www.saucedemo.com/\u001b[7minventory.html\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"https://www.saucedemo.com/\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/\"\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"https://www.saucedemo.com/\u001b[7minventory.html\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"https://www.saucedemo.com/\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/\"\u001b[22m\n\n    at C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\screenshot.spec.ts:18:20",
-                    "location": {
-                      "file": "C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\screenshot.spec.ts",
-                      "column": 20,
-                      "line": 18
-                    },
-                    "snippet": "\u001b[0m \u001b[90m 16 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"[type='password']\"\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m\"secret_sauce\"\u001b[39m)\n \u001b[90m 17 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\".submit-button\"\u001b[39m)\u001b[33m.\u001b[39mclick()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m (\u001b[32m\"https://www.saucedemo.com/inventory.html\"\u001b[39m)\n \u001b[90m 20 |\u001b[39m })\n \u001b[90m 21 |\u001b[39m\u001b[0m"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\screenshot.spec.ts",
-                        "column": 20,
-                        "line": 18
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"https://www.saucedemo.com/\u001b[7minventory.html\u001b[27m\"\u001b[39m\nReceived: \u001b[31m\"https://www.saucedemo.com/\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 16 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\"[type='password']\"\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m\"secret_sauce\"\u001b[39m)\n \u001b[90m 17 |\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m\".submit-button\"\u001b[39m)\u001b[33m.\u001b[39mclick()\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 18 |\u001b[39m \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL\n \u001b[90m    |\u001b[39m                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 19 |\u001b[39m (\u001b[32m\"https://www.saucedemo.com/inventory.html\"\u001b[39m)\n \u001b[90m 20 |\u001b[39m })\n \u001b[90m 21 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\screenshot.spec.ts:18:20\u001b[22m"
-                    }
-                  ],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:21.142Z",
-                  "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "screenshot",
-                      "contentType": "image/png",
-                      "path": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\screenshot-screenshotbyconfig-chromium\\test-failed-1.png"
-                    },
-                    {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\screenshot-screenshotbyconfig-chromium\\video.webm"
-                    },
-                    {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "C:\\Users\\Qsp\\Desktop\\7-9pm\\test-results\\screenshot-screenshotbyconfig-chromium\\error-context.md"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "C:\\Users\\Qsp\\Desktop\\7-9pm\\tests\\screenshot.spec.ts",
-                    "column": 20,
-                    "line": 18
-                  }
-                }
-              ],
-              "status": "unexpected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "e6e0a5cfb1a0a8a16337-a07ec67dde141a18e013",
@@ -978,26 +715,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 4,
-                  "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 1579,
-                  "errors": [],
-                  "stdout": [
-                    {
-                      "text": "\u001b[33mtrue\u001b[39m\n"
-                    }
-                  ],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:27.882Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "f3eea7fe93a14e2f035c-2cd3ae7c082b9065b71b",
@@ -1024,22 +743,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 4,
-                  "parallelIndex": 3,
-                  "status": "passed",
-                  "duration": 4823,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:31.111Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "d971a848f510cadb0706-e588a6765765a2cc6639",
@@ -1066,22 +771,8 @@
               "expectedStatus": "passed",
               "projectId": "chromium",
               "projectName": "chromium",
-              "results": [
-                {
-                  "workerIndex": 5,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 4960,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2026-12-04T10:44:35.347Z",
-                  "annotations": [],
-                  "attachments": []
-                }
-              ],
-              "status": "expected"
+              "results": [],
+              "status": "skipped"
             }
           ],
           "id": "c2d1f5576d9c978dc5a7-fb698d0b66e219affe42",
@@ -1094,11 +785,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-04T10:43:54.326Z",
-    "duration": 46610.235,
-    "expected": 17,
-    "skipped": 0,
-    "unexpected": 3,
+    "startTime": "2026-12-05T11:04:21.750Z",
+    "duration": 4258.5830000000005,
+    "expected": 0,
+    "skipped": 20,
+    "unexpected": 0,
     "flaky": 0
   }
 }

@@ -1,238 +1,118 @@
-<testsuites id="" name="" tests="20" failures="1" skipped="0" errors="2" time="46.610235">
-<testsuite name="Assertion.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="2" failures="0" skipped="0" time="7.862" errors="0">
-<testcase name="soft assertion" classname="Assertion.spec.ts" time="5.293">
+<testsuites id="" name="" tests="20" failures="0" skipped="20" errors="0" time="4.258583000000001">
+<testsuite name="Assertion.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0.061" errors="0">
+<testcase name="soft assertion" classname="Assertion.spec.ts">
+<skipped>
+</skipped>
 </testcase>
-<testcase name="custom message" classname="Assertion.spec.ts" time="2.569">
-</testcase>
-</testsuite>
-<testsuite name="AutoWait.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="7.578" errors="0">
-<testcase name="XpathByAttribute" classname="AutoWait.spec.ts" time="7.578">
-</testcase>
-</testsuite>
-<testsuite name="browserControl.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="7.894" errors="0">
-<testcase name="screenshot" classname="browserControl.spec.ts" time="7.894">
+<testcase name="custom message" classname="Assertion.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="dialog.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="16.978" errors="0">
-<testcase name="dialog1" classname="dialog.spec.ts" time="16.978">
-<system-out>
-<![CDATA[alert
-I am an alert box!
-]]>
-</system-out>
+<testsuite name="AutoWait.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0.558" errors="0">
+<testcase name="XpathByAttribute" classname="AutoWait.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="Dropdown.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="26.602" errors="1">
-<testcase name="AutoSuggestion" classname="Dropdown.spec.ts" time="26.602">
-<system-out>
-<![CDATA[
-[[ATTACHMENT|..\test-results\Dropdown-AutoSuggestion-chromium\test-failed-1.png]]
-
-[[ATTACHMENT|..\test-results\Dropdown-AutoSuggestion-chromium\video.webm]]
-
-[[ATTACHMENT|..\test-results\Dropdown-AutoSuggestion-chromium\error-context.md]]
-]]>
-</system-out>
-<error message="locator.fill: Timeout 25000ms exceeded." type="TimeoutError">
-<![CDATA[  [chromium] › Dropdown.spec.ts:65:6 › AutoSuggestion ──────────────────────────────────────────────
-
-    TimeoutError: locator.fill: Timeout 25000ms exceeded.
-    Call log:
-      - waiting for locator('#twotabsearchtextbox')
-        - waiting for "https://www.amazon.com/" navigation to finish...
-        - navigated to "https://www.amazon.com/"
-
-
-      65 | test.only("AutoSuggestion",async({page})=>{
-      66 |     await page.goto("https://www.amazon.com/")
-    > 67 |     await page.locator("#twotabsearchtextbox").fill("shoes")
-         |                                                ^
-      68 |     let suggestion:Locator[]=await page.locator("//div[@role='row']").all()
-      69 |     for(let allsuggestion of suggestion){
-      70 |      let  text= await allsuggestion.textContent()
-        at C:\Users\Qsp\Desktop\7-9pm\tests\Dropdown.spec.ts:67:48
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\Dropdown-AutoSuggestion-chromium\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\Dropdown-AutoSuggestion-chromium\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\Dropdown-AutoSuggestion-chromium\error-context.md
-]]>
-</error>
+<testsuite name="browserControl.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0.752" errors="0">
+<testcase name="screenshot" classname="browserControl.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="Explicitwait.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="2" failures="0" skipped="0" time="4.021" errors="0">
-<testcase name="pagewait-event" classname="Explicitwait.spec.ts" time="1.324">
-<system-out>
-<![CDATA[C:\Users\Qsp\Desktop\7-9pm\test-results\.playwright-artifacts-2\ca3fed10-41bc-4ed3-80fe-e8bd3afeee14
-]]>
-</system-out>
-</testcase>
-<testcase name="customwait" classname="Explicitwait.spec.ts" time="2.697">
+<testsuite name="dialog.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0.733" errors="0">
+<testcase name="dialog1" classname="dialog.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="filedownload.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.974" errors="0">
-<testcase name="filedownloadpopup" classname="filedownload.spec.ts" time="3.974">
-<system-out>
-<![CDATA[C:\Users\Qsp\Desktop\7-9pm\test-results\.playwright-artifacts-0\1ce7ab77-b68c-4c29-ac28-50c95d62765e
-amruta.txt
-]]>
-</system-out>
+<testsuite name="Dropdown.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="AutoSuggestion" classname="Dropdown.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="frames.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.099" errors="0">
-<testcase name="nested frame" classname="frames.spec.ts" time="4.099">
+<testsuite name="Explicitwait.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="2" failures="0" skipped="2" time="0" errors="0">
+<testcase name="pagewait-event" classname="Explicitwait.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+<testcase name="customwait" classname="Explicitwait.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="getBymethods.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.65" errors="0">
-<testcase name="getBytestId" classname="getBymethods.spec.ts" time="3.65">
+<testsuite name="filedownload.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="filedownloadpopup" classname="filedownload.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="hardwait.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.912" errors="0">
-<testcase name="hardcodewait1" classname="hardwait.spec.ts" time="3.912">
-<system-out>
-<![CDATA[[
-  [32m'shoes for men sports'[39m,
-  [32m'shoes for woman'[39m,
-  [32m'shoes for men casual'[39m,
-  [32m'shoes for men formal'[39m,
-  [32m'shoes rack with door'[39m,
-  [32m'shoes for men sports puma'[39m,
-  [32m'shoes for women casual'[39m,
-  [32m'shoes for men sports nike'[39m,
-  [32m'shoes stand for home metal'[39m,
-  [32m'shoes cleaner'[39m
-]
-]]>
-</system-out>
+<testsuite name="frames.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="nested frame" classname="frames.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="loginPom.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="26.495" errors="1">
-<testcase name="login+pommethod+ddt" classname="loginPom.spec.ts" time="26.495">
-<system-out>
-<![CDATA[
-[[ATTACHMENT|..\test-results\loginPom-login-pommethod-ddt-chromium\test-failed-1.png]]
-
-[[ATTACHMENT|..\test-results\loginPom-login-pommethod-ddt-chromium\video.webm]]
-
-[[ATTACHMENT|..\test-results\loginPom-login-pommethod-ddt-chromium\error-context.md]]
-]]>
-</system-out>
-<error message="locator.fill: Timeout 25000ms exceeded." type="TimeoutError">
-<![CDATA[  [chromium] › loginPom.spec.ts:16:6 › login+pommethod+ddt ─────────────────────────────────────────
-
-    TimeoutError: locator.fill: Timeout 25000ms exceeded.
-    Call log:
-      - waiting for locator('#user-name')
-
-
-       at ..\pages\loginPage.ts:16
-
-      14 |      async loginmethod(url:string,username:string,password:string){
-      15 |         await this.page.goto(url)
-    > 16 |         await this.username.fill(username)
-         |                             ^
-      17 |         await this.password.fill(password)
-      18 |         await this.loginbutton.click()
-      19 |      }
-        at loginPage.loginmethod (C:\Users\Qsp\Desktop\7-9pm\pages\loginPage.ts:16:29)
-        at C:\Users\Qsp\Desktop\7-9pm\tests\loginPom.spec.ts:21:1
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\loginPom-login-pommethod-ddt-chromium\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\loginPom-login-pommethod-ddt-chromium\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\loginPom-login-pommethod-ddt-chromium\error-context.md
-]]>
-</error>
+<testsuite name="getBymethods.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="getBytestId" classname="getBymethods.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="MouseAction.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="6.395" errors="0">
-<testcase name="dragAndDrop" classname="MouseAction.spec.ts" time="6.395">
+<testsuite name="hardwait.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="hardcodewait1" classname="hardwait.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="notification.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="0.888" errors="0">
-<testcase name="notification" classname="notification.spec.ts" time="0.888">
-<system-out>
-<![CDATA[granted
-]]>
-</system-out>
+<testsuite name="loginPom.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="login+pommethod+ddt" classname="loginPom.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="pim.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="16.731" errors="0">
-<testcase name="Add, verify and delete a Leave Type in Leave" classname="pim.spec.ts" time="16.731">
+<testsuite name="MouseAction.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="dragAndDrop" classname="MouseAction.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="screenshot.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="1" skipped="0" time="5.936" errors="0">
-<testcase name="screenshotbyconfig" classname="screenshot.spec.ts" time="5.936">
-<system-out>
-<![CDATA[
-[[ATTACHMENT|..\test-results\screenshot-screenshotbyconfig-chromium\test-failed-1.png]]
-
-[[ATTACHMENT|..\test-results\screenshot-screenshotbyconfig-chromium\video.webm]]
-
-[[ATTACHMENT|..\test-results\screenshot-screenshotbyconfig-chromium\error-context.md]]
-]]>
-</system-out>
-<failure message="expect(page).toHaveURL(expected) failed" type="expect.toHaveURL">
-<![CDATA[  [chromium] › screenshot.spec.ts:13:6 › screenshotbyconfig ────────────────────────────────────────
-
-    Error: expect(page).toHaveURL(expected) failed
-
-    Expected: "https://www.saucedemo.com/inventory.html"
-    Received: "https://www.saucedemo.com/"
-    Timeout:  5000ms
-
-    Call log:
-      - Expect "toHaveURL" with timeout 5000ms
-        14 × locator resolved to <html lang="en">…</html>
-           - unexpected value "https://www.saucedemo.com/"
-
-
-      16 | await page.locator("[type='password']").fill("secret_sauce")
-      17 | await page.locator(".submit-button").click()
-    > 18 | await expect(page).toHaveURL
-         |                    ^
-      19 | ("https://www.saucedemo.com/inventory.html")
-      20 | })
-      21 |
-        at C:\Users\Qsp\Desktop\7-9pm\tests\screenshot.spec.ts:18:20
-
-    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
-    ..\test-results\screenshot-screenshotbyconfig-chromium\test-failed-1.png
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
-    ..\test-results\screenshot-screenshotbyconfig-chromium\video.webm
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-    Error Context: ..\test-results\screenshot-screenshotbyconfig-chromium\error-context.md
-]]>
-</failure>
+<testsuite name="notification.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="notification" classname="notification.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="WebelementControl.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="1.579" errors="0">
-<testcase name="waitfor" classname="WebelementControl.spec.ts" time="1.579">
-<system-out>
-<![CDATA[[33mtrue[39m
-]]>
-</system-out>
+<testsuite name="pim.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="Add, verify and delete a Leave Type in Leave" classname="pim.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="writingdataback.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.823" errors="0">
-<testcase name="from application writing data" classname="writingdataback.spec.ts" time="4.823">
+<testsuite name="screenshot.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="screenshotbyconfig" classname="screenshot.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
-<testsuite name="xpath.spec.ts" timestamp="2026-12-04T10:43:56.698Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.96" errors="0">
-<testcase name="XpathByaxes" classname="xpath.spec.ts" time="4.96">
+<testsuite name="WebelementControl.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="waitfor" classname="WebelementControl.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="writingdataback.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="from application writing data" classname="writingdataback.spec.ts">
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="xpath.spec.ts" timestamp="2026-12-05T11:04:23.524Z" hostname="chromium" tests="1" failures="0" skipped="1" time="0" errors="0">
+<testcase name="XpathByaxes" classname="xpath.spec.ts">
+<skipped>
+</skipped>
 </testcase>
 </testsuite>
 </testsuites>
