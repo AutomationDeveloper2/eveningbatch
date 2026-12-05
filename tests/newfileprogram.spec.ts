@@ -1,5 +1,6 @@
 import {test,expect} from "@playwright/test"
-test("verify the titleOf page--junior222",async({page})=>{
+
+test("verify the titleOf page--junior",async({page})=>{
 await page.goto("https://www.instagram.com/")
 await expect(page).toHaveTitle("Instagram")
 let titleofpage:string =await page.title()
